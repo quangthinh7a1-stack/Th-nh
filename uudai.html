@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="vi"><!-- InstanceBegin template="/Templates/mau1.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<meta charset="UTF-8">
+<title>Online Store</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Bootstrap CSS -->
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+<!-- jQuery -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+<style>
+/* ===== BODY ===== */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg,#6a7bd1,#7c4fa1);
+  color: white;
+}
+
+/* ===== JUMBOTRON ===== */
+.jumbotron {
+  position: relative;
+  height: 33vh;
+  margin-bottom: 0;
+  background: transparent;
+  text-align: center;
+  overflow: hidden;
+}
+
+.jumbotron h1,
+.jumbotron p {
+  position: relative;
+  z-index: 2;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  margin-bottom: 30px;
+  border-radius: 0;
+}
+
+/* ===== PANEL ===== */
+.panel {
+  cursor: pointer;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: rgba(0,0,0,0.3);
+  padding: 30px 0;
+  margin-top: 30px;
+}
+/* ===== CONTACT SECTION ===== */
+.contact-section {
+  position: relative;
+  padding: 60px 0;
+  overflow: hidden;
+}
+
+.contact-box {
+  position: relative;
+  z-index: 2;
+  background: rgba(0,0,0,0.3);
+  padding: 20px;
+  border-radius: 10px;
+}
+body{
+  background: linear-gradient(135deg,#6a7bd1,#7c4fa1);
+  color: white;
+}
+
+.account-box{
+  background: rgba(0,0,0,0.35);
+  padding: 25px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 400px;
+    justify-content: center;   /* căn giữa ngang */
+  align-items: center;
+}
+
+h2{
+  text-align: center;
+  margin-bottom: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- ===== HEADER ===== -->
+<div class="jumbotron">
+  <div class="container">
+    <h1>Online Store</h1>
+    <p>Mission, Vision & Values</p>
+  </div>
+</div>
+
+<!-- ===== MENU ===== -->
+<nav class="navbar navbar-inverse">
+  <div class="container-fluid">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="#">Logo</a>
+    </div>
+
+    <div class="collapse navbar-collapse" id="myNavbar">
+      <ul class="nav navbar-nav">
+        <li><a href="index.html">Trang chủ</a></li>
+        <li><a href="gioithieumaytinh.html">Giới thiệu máy tính</a></li>
+        <li><a href="gioithieudt.html">Giới thiệu điện thoại</a></li>
+        <li><a href="uudai.html">Ưu đãi</a></li>
+        <li><a href="lienhe.html">Liên hệ</a></li>
+      </ul>
+      <ul class="nav navbar-nav navbar-right">
+        <li><a href="dangnhap.html"><span class="glyphicon glyphicon-user"></span> tài khoản</a></li>
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== CONTENT ===== -->
+<div class="container">
+  <div class="row"><!-- InstanceBeginEditable name="EditRegion1" -->
+
+  <!-- InstanceEndEditable --><!-- InstanceBeginEditable name="EditRegion2" -->
+<div class="container">
+  <div class="row">
+    <div class="col-sm-4">
+      <div class="panel panel-primary">
+        <div class="panel-heading">Laptop Gaming</div>
+        <div class="panel-body"><img src="images/laptop_gaming.jpg" class="img-responsive" style="width:100%" alt="Image"></div>
+        <p class="deal-price">Giá ưu đãi: 19.900.000đ</p>
+        <div class="panel-footer"></div>
+      </div>
+    </div>
+    <div class="col-sm-4">
+      <div class="panel panel-danger">
+        <div class="panel-heading">Laptop Văn Phòng</div>
+        <div class="panel-body"><img src="images/laptop-van-phong.png" class="img-responsive" style="width:100%" alt="Image"></div>
+         <p class="deal-price">Giá ưu đãi: 11.900.000đ</p>
+        <div class="panel-footer"></div>
+      </div>
+    </div>
+    <div class="col-sm-4">
+      <div class="panel panel-success">
+        <div class="panel-heading">PC Gaming</div>
+        <div class="panel-body"><img src="images/pc_gaming.jpg" class="img-responsive" style="width:100%" alt="Image"></div>
+        <p class="deal-price">Giá ưu đãi: 24.500.000đ</p>
+        <div class="panel-footer"></div>
+      </div>
+    </div>
+  </div>
+</div>
+  <!-- InstanceEndEditable --><!-- InstanceBeginEditable name="EditRegion3" -->
+ 
+  <!-- InstanceEndEditable --></div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer class="container-fluid text-center">
+  <p>Online Store Copyright</p>
+  <form class="form-inline">
+    Get deals:
+    <input type="email" class="form-control" placeholder="Email Address">
+    <button type="button" class="btn btn-danger">Sign Up</button>
+  </form>
+</footer>
+
+<!-- ===== SCRIPT MENU ===== -->
+<script>
+$(document).ready(function () {
+  $(".panel").click(function () {
+    alert("Ưu đãi đang diễn ra!");
+  });
+});
+</script>
+<script>
+$(document).ready(function () {
+  var url = window.location.pathname.split("/").pop();
+
+  if (url === "") {
+    url = "Trangchu.html";
+  }
+
+  $(".nav.navbar-nav li").removeClass("active");
+
+  $('.nav.navbar-nav li a[href="' + url + '"]')
+    .parent()
+    .addClass("active");
+});
+</script>
+<script>
+/* ĐĂNG KÝ */
+function register(){
+  var user = document.getElementById("regUser").value;
+  var pass = document.getElementById("regPass").value;
+  var email = document.getElementById("regEmail").value;
+
+  if(user === "" || pass === "" || email === ""){
+    document.getElementById("regMsg").innerHTML = "❌ Vui lòng nhập đầy đủ thông tin";
+    return;
+  }
+
+  localStorage.setItem("username", user);
+  localStorage.setItem("password", pass);
+  localStorage.setItem("email", email);
+
+  document.getElementById("regMsg").innerHTML = "✅ Đăng ký thành công!";
+}
+
+/* ĐĂNG NHẬP */
+function login(){
+  var user = document.getElementById("loginUser").value;
+  var pass = document.getElementById("loginPass").value;
+
+  var savedUser = localStorage.getItem("username");
+  var savedPass = localStorage.getItem("password");
+
+  if(user === savedUser && pass === savedPass){
+    document.getElementById("loginMsg").innerHTML = "✅ Đăng nhập thành công!";
+  } else {
+    document.getElementById("loginMsg").innerHTML = "❌ Sai tài khoản hoặc mật khẩu";
+  }
+}
+</script>
+
+<!-- ===== SCRIPT TUYẾT RƠI (CHỈ TRONG JUMBOTRON) ===== -->
+<script>
+window.onload = function () {
+
+  var box = document.querySelector(".jumbotron");
+  var canvas = document.createElement("canvas");
+  box.appendChild(canvas);
+
+  canvas.style.position = "absolute";
+  canvas.style.top = "0";
+  canvas.style.left = "0";
+  canvas.style.width = "100%";
+  canvas.style.height = "100%";
+  canvas.style.pointerEvents = "none";
+  canvas.style.zIndex = "1";
+
+  function resizeCanvas() {
+    canvas.width = box.offsetWidth;
+    canvas.height = box.offsetHeight;
+  }
+  resizeCanvas();
+  window.addEventListener("resize", resizeCanvas);
+
+  var ctx = canvas.getContext("2d");
+  var snow = [];
+
+  for (var i = 0; i < 50; i++) {
+    snow.push({
+      x: Math.random() * canvas.width,
+      y: Math.random() * canvas.height,
+      r: Math.random() * 3 + 1,
+      d: Math.random() * 1.5 + 0.5
+    });
+  }
+
+  function drawSnow() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    ctx.fillStyle = "rgba(255,255,255,0.8)";
+    ctx.beginPath();
+
+    for (var i = 0; i < snow.length; i++) {
+      var p = snow[i];
+      ctx.moveTo(p.x, p.y);
+      ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+      p.y += p.d;
+      if (p.y > canvas.height) {
+        p.y = 0;
+        p.x = Math.random() * canvas.width;
+      }
+    }
+    ctx.fill();
+  }
+
+  setInterval(drawSnow, 30);
+};
+</script>
+
+</body>
+<!-- InstanceEnd --></html>
